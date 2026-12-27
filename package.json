@@ -1,5 +1,5 @@
 {
-  "packageManager": "pnpm@10.34.10",
+  "packageManager": "pnpm@12.10.0",
   "name": "footprint",
   "version": "0.1.0",
   "private": true,
@@ -28,7 +28,7 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "recharts": "^3.8.0",
-    "shadcn": "^4.19.0",
+    "shadcn": "^4.24.1",
     "sonner": "^2.0.7",
     "tailwind-merge": "^2.5.4",
     "vaul": "^1.1.1",
